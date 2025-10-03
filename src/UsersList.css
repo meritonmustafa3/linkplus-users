@@ -1,0 +1,6 @@
+.container {
+  display: grid;
+  gap: 8;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 16;
+}

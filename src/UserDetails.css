@@ -1,0 +1,129 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --muted: #94a3b8;
+  --text: #e5e7eb;
+  --border: #1f2937;
+  --brand: #22c55e;
+  --brand-2: #60a5fa;
+  --danger: #dc2626;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.userdetails-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px;
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.ud-title {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--brand-2);
+}
+
+.ud-info p {
+  margin: 10px 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.ud-info span {
+  font-weight: 600;
+  color: var(--muted);
+  display: inline-block;
+  min-width: 100px;
+}
+
+.ud-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.ud-form {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.ud-form .field {
+  display: flex;
+  flex-direction: column;
+}
+
+.ud-form .field.full {
+  grid-column: 1 / -1;
+}
+
+.field-label {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.ud-form input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0f172a;
+  color: var(--text);
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.ud-form input:focus {
+  border-color: var(--brand-2);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  color: #0b1220;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.1);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--muted);
+}
+
+.btn-ghost:hover {
+  color: var(--text);
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
